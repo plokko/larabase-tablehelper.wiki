@@ -9,6 +9,7 @@ TableHelper::make(User::class)
            //...
  ])
  ->selection(true) //<-- Enables selection
+ // ->selection('id') //<-- Enables selection for the id column
  ->register();
 ```
 
