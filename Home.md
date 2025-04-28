@@ -42,9 +42,8 @@ class UserController extends Controller
                 new FieldColumn(name: 'name'),
                 new FieldColumn(name: 'email', type: 'email'),
             ])
-        // Register the table in the page
+        // Register the table in the page (as default table, no name)
             ->register();
-        // There is no need to pass the table to the view
 
         // You can add multiple table instances in a page,
         // with different names
@@ -57,6 +56,7 @@ class UserController extends Controller
             ->register('roles');
 
 
+        // There is no need to pass the table to the view
         return Inertia::render('User/Index', []);
     }
 }
