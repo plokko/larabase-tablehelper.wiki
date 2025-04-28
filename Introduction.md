@@ -1,6 +1,4 @@
-# Laravel TableHelper
-
-A Laravel/Inertiajs table helper, based on `spatie/laravel-query-builder` to easly make interactive AJAX table (
+**Laravel TableHelper** is a Laravel/Inertiajs table helper, based on `spatie/laravel-query-builder`, that helps you easly make interactive AJAX table (
 filterable, sortable, etc.).
 
 ## Requirements
